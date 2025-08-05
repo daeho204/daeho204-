@@ -1,6 +1,6 @@
 # daeho204-
 My Developer Portfolio
-# 홍대호 (Daeho Hong)
+# 김대호 (Daeho Kim)
 
 **AI/시스템 개발자 | Python · C++ · LLM Fine-tuning**
 
